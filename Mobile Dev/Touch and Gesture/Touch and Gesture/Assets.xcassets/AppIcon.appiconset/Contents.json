@@ -1,0 +1,38 @@
+{
+  "images" : [
+    {
+      "filename" : "pngtree-grid-png-white-background-transparent-simple-design-minimal-black-png-image_16289349.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    },
+    {
+      "appearances" : [
+        {
+          "appearance" : "luminosity",
+          "value" : "dark"
+        }
+      ],
+      "filename" : "pngtree-grid-png-white-background-transparent-simple-design-minimal-black-png-image_16289349 1.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    },
+    {
+      "appearances" : [
+        {
+          "appearance" : "luminosity",
+          "value" : "tinted"
+        }
+      ],
+      "filename" : "pngtree-grid-png-white-background-transparent-simple-design-minimal-black-png-image_16289349 2.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
